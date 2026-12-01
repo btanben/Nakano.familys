@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>NAKANO FAMILY | MIKULOGY</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#eee;font-family:Arial,sans-serif}
+header{
+height:75px;padding:0 7%;display:flex;align-items:center;
+justify-content:space-between;border-bottom:1px solid #252525;
+position:sticky;top:0;background:rgba(8,8,8,.96);z-index:10
+}
+.logo{color:white;text-decoration:none;font-size:16px;font-weight:bold;letter-spacing:3px}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:#999;text-decoration:none;font-size:11px;letter-spacing:1px}
+nav a:hover{color:white}
+.language-button{background:#171717;border:1px solid #333;color:white;padding:9px 13px;border-radius:5px;cursor:pointer}
+.hero{
+min-height:570px;padding:110px 20px;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+border-bottom:1px solid #222
+}
+.hero-label{color:#777;font-size:11px;letter-spacing:5px;margin-bottom:25px}
+.hero h1{font-size:clamp(42px,10vw,95px);letter-spacing:-5px;font-weight:800}
+.hero h1 span{color:#777}
+.hero p{color:#999;margin-top:20px;font-size:15px}
+.main-button{
+display:inline-block;margin-top:35px;padding:14px 28px;background:white;
+color:black;text-decoration:none;font-size:11px;font-weight:bold;
+letter-spacing:2px;border-radius:3px;transition:.2s
+}
+.main-button:hover{background:#ccc;transform:translateY(-3px)}
+section{padding:85px 7%}
+.section-label{color:#777;font-size:11px;letter-spacing:4px;margin-bottom:12px}
+.section-title{font-size:clamp(28px,5vw,45px);margin-bottom:15px}
+.section-description{color:#888;font-size:14px;margin-bottom:40px;line-height:1.8}
+.sisters{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px
+}
+.sister-card{
+display:block;padding:28px 23px;min-height:190px;background:#101010;
+border:1px solid #252525;border-radius:8px;text-decoration:none;transition:.25s
+}
+.sister-card:hover{background:#171717;border-color:#666;transform:translateY(-5px)}
+.sister-number{color:#666;font-size:11px;letter-spacing:3px}
+.sister-card h3{color:white;font-size:23px;margin-top:22px}
+.sister-card p{color:#888;font-size:12px;margin-top:8px}
+.arrow{display:block;color:#777;margin-top:20px;font-size:11px;letter-spacing:1px}
+.gallery-section{background:#0d0d0d;border-top:1px solid #222;border-bottom:1px solid #222}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.gallery-card{
+background:#111;border:1px solid #252525;border-radius:8px;
+overflow:hidden;transition:.25s
+}
+.gallery-card:hover{transform:translateY(-5px);border-color:#666}
+.gallery-image{
+height:230px;background:linear-gradient(145deg,#191919,#0c0c0c);
+display:flex;align-items:center;justify-content:center;
+color:#666;font-size:11px;letter-spacing:3px
+}
+.gallery-info{padding:18px}
+.gallery-info h3{font-size:17px;margin-bottom:7px}
+.gallery-info p{font-size:12px;color:#888}
+.gallery-info a{display:inline-block;color:#bbb;text-decoration:none;font-size:11px;margin-top:15px;letter-spacing:1px}
+.gallery-info a:hover{color:white}
+.about-content{max-width:700px}
+.about-content p{color:#999;font-size:15px;margin-top:18px;line-height:1.9}
+footer{padding:45px 20px;text-align:center;color:#666;border-top:1px solid #222}
+.footer-logo{color:#ddd;font-size:14px;letter-spacing:4px;margin-bottom:12px}
+footer p{font-size:11px;margin-top:8px;letter-spacing:1px}
+@media(max-width:600px){
+header{padding:0 5%}
+nav{gap:12px}
+nav a{font-size:9px}
+.hero{min-height:470px}
+.hero h1{letter-spacing:-3px}
+section{padding:65px 6%}
+.gallery-image{height:190px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a class="logo" href="index.html">NAKANO FAMILY</a>
+<nav>
+<a href="#sisters" data-en="SISTERS" data-ru="СЁСТРЫ">SISTERS</a>
+<a href="#gallery" data-en="GALLERY" data-ru="ГАЛЕРЕЯ">GALLERY</a>
+<a href="#about" data-en="ABOUT" data-ru="О САЙТЕ">ABOUT</a>
+<button class="language-button" onclick="changeLanguage()">EN / RU</button>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-label" data-en="THE QUINTESSENTIAL QUINTUPLETS" data-ru="ПЯТЬ НЕВЕСТ">
+THE QUINTESSENTIAL QUINTUPLETS
+</div>
+<h1>NAKANO <span>FAMILY</span></h1>
+<p data-en="Five sisters. Five personalities. One family."
+data-ru="Пять сестёр. Пять характеров. Одна семья.">
+Five sisters. Five personalities. One family.
+</p>
+<a href="#sisters" class="main-button"
+data-en="EXPLORE THE SISTERS" data-ru="ПОЗНАКОМИТЬСЯ С СЁСТРАМИ">
+EXPLORE THE SISTERS
+</a>
+</div>
+
+<section id="sisters">
+<div class="section-label" data-en="CHARACTER DATABASE" data-ru="БАЗА ПЕРСОНАЖЕЙ">CHARACTER DATABASE</div>
+<h2 class="section-title" data-en="Meet the sisters." data-ru="Познакомься с сёстрами.">Meet the sisters.</h2>
+<p class="section-description" data-en="Choose a character to explore her complete profile."
+data-ru="Выбери персонажа, чтобы открыть её подробный профиль.">
+Choose a character to explore her complete profile.
+</p>
+
+<div class="sisters">
+
+<a href="ichika.html" class="sister-card">
+<div class="sister-number">01 / FIRST</div>
+<h3>Ichika Nakano</h3>
+<p data-en="The eldest sister · Actress" data-ru="Старшая сестра · Актриса">The eldest sister · Actress</p>
+<span class="arrow">VIEW PROFILE →</span>
+</a>
+
+<a href="nino.html" class="sister-card">
+<div class="sister-number">02 / SECOND</div>
+<h3>Nino Nakano</h3>
+<p data-en="The protective sister · Fashion" data-ru="Защитница сестёр · Мода">The protective sister · Fashion</p>
+<span class="arrow">VIEW PROFILE →</span>
+</a>
+
+<a href="miku.html" class="sister-card">
+<div class="sister-number">03 / THIRD</div>
+<h3>Miku Nakano</h3>
+<p data-en="The quiet sister · History" data-ru="Тихая сестра · История">The quiet sister · History</p>
+<span class="arrow">VIEW PROFILE →</span>
+</a>
+
+<a href="yotsuba.html" class="sister-card">
+<div class="sister-number">04 / FOURTH</div>
+<h3>Yotsuba Nakano</h3>
+<p data-en="The energetic sister · Sports" data-ru="Энергичная сестра · Спорт">The energetic sister · Sports</p>
+<span class="arrow">VIEW PROFILE →</span>
+</a>
+
+<a href="itsuki.html" class="sister-card">
+<div class="sister-number">05 / FIFTH</div>
+<h3>Itsuki Nakano</h3>
+<p data-en="The serious sister · Studies" data-ru="Серьёзная сестра · Учёба">The serious sister · Studies</p>
+<span class="arrow">VIEW PROFILE →</span>
+</a>
+
+</div>
+</section>
+
+<section class="gallery-section" id="gallery">
+<div class="section-label" data-en="VISUAL COLLECTION" data-ru="КОЛЛЕКЦИЯ ИЗОБРАЖЕНИЙ">VISUAL COLLECTION</div>
+<h2 class="section-title" data-en="The Gallery." data-ru="Галерея.">The Gallery.</h2>
+<p class="section-description"
+data-en="Explore the five sisters in one visual collection."
+data-ru="Пять сестёр в одной коллекции.">
+Explore the five sisters in one visual collection.
+</p>
+
+<div class="gallery-grid">
+
+<div class="gallery-card">
+<div class="gallery-image">ICHIKA</div>
+<div class="gallery-info">
+<h3>Ichika Nakano</h3>
+<p>01 · First sister</p>
+<a href="gallery.html">OPEN GALLERY →</a>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-image">NINO</div>
+<div class="gallery-info">
+<h3>Nino Nakano</h3>
+<p>02 · Second sister</p>
+<a href="gallery.html">OPEN GALLERY →</a>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-image">MIKU</div>
+<div class="gallery-info">
+<h3>Miku Nakano</h3>
+<p>03 · Third sister</p>
+<a href="gallery.html">OPEN GALLERY →</a>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-image">YOTSUBA</div>
+<div class="gallery-info">
+<h3>Yotsuba Nakano</h3>
+<p>04 · Fourth sister</p>
+<a href="gallery.html">OPEN GALLERY →</a>
+</div>
+</div>
+
+<div class="gallery-card">
+<div class="gallery-image">ITSUKI</div>
+<div class="gallery-info">
+<h3>Itsuki Nakano</h3>
+<p>05 · Fifth sister</p>
+<a href="gallery.html">OPEN GALLERY →</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<div class="about-content">
+<div class="section-label" data-en="ABOUT THIS PROJECT" data-ru="О ПРОЕКТЕ">ABOUT THIS PROJECT</div>
+<h2 class="section-title" data-en="More than five characters." data-ru="Больше, чем пять персонажей.">
+More than five characters.
+</h2>
+<p data-en="NAKANO FAMILY is an independent fan-made website dedicated to the five Nakano sisters from The Quintessential Quintuplets. Explore their personalities, stories, relationships, and individual profiles."
+data-ru="NAKANO FAMILY — независимый фанатский сайт, посвящённый пяти сёстрам Накано из «Пяти невест». Здесь можно изучить их характеры, истории, отношения и отдельные профили.">
+NAKANO FAMILY is an independent fan-made website dedicated to the five Nakano sisters from The Quintessential Quintuplets. Explore their personalities, stories, relationships, and individual profiles.
+</p>
+<p data-en="Created with passion as a personal fan project."
+data-ru="Создано с любовью как личный фанатский проект.">
+Created with passion as a personal fan project.
+</p>
+</div>
+</section>
+
+<footer>
+<div class="footer-logo">NAKANO FAMILY</div>
+<p>FAN-MADE PROJECT · NOT OFFICIAL</p>
+<p>MADE WITH MIKULOGY</p>
+<p>© 2026 NAKANO FAMILY</p>
+</footer>
+
+<script>
+let currentLanguage = "en";
+
+function changeLanguage() {
+currentLanguage = currentLanguage === "en" ? "ru" : "en";
+
+document.querySelectorAll("[data-en]").forEach(element => {
+element.textContent = element.getAttribute("data-" + currentLanguage);
+});
+
+document.documentElement.lang = currentLanguage;
+}
+</script>
+
+</body>
+</html>
